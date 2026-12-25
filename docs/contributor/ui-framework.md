@@ -1,8 +1,5 @@
 ---
-layout: default
-title: UI Framework
-nav_order: 1
-parent: Contributor Docs
+title: "UI Framework"
 ---
 
 # Introduction

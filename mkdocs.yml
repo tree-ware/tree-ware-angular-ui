@@ -1,0 +1,30 @@
+site_name: Tree-Ware Angular UI
+site_url: https://www.tree-ware.org/tree-ware-angular-ui/
+nav:
+  - Home: index.md
+  - User Docs:
+    - Overview: user/index.md
+  - Contributor Docs:
+    - Overview: contributor/index.md
+    - UI Framework: contributor/ui-framework.md
+    - Auto Generated UI: contributor/auto-generated-ui.md
+    - API Navigator: contributor/api-navigator.md
+plugins:
+  - search
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: light green
+    accent: green
+  features:
+    - navigation.expand
+    - navigation.footer
+    - navigation.indexes
+    - navigation.path
+    - navigation.sections
+    - navigation.tracking
+    - search.highlight
+    - search.suggest
+    - toc.follow
+    - toc.integrate

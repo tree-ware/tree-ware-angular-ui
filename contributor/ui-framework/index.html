@@ -1,0 +1,749 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://www.tree-ware.org/tree-ware-angular-ui/contributor/ui-framework/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../auto-generated-ui/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>UI Framework - Tree-Ware Angular UI</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="light-green" data-md-color-accent="green">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#introduction" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Tree-Ware Angular UI" class="md-header__button md-logo" aria-label="Tree-Ware Angular UI" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Tree-Ware Angular UI
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              UI Framework
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Tree-Ware Angular UI" class="md-nav__button md-logo" aria-label="Tree-Ware Angular UI" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Tree-Ware Angular UI
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../user/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Docs
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User Docs
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributor Docs
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contributor Docs
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UI Framework
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../auto-generated-ui/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Auto Generated UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api-navigator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Navigator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Contributor Docs
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="introduction">Introduction</h1>
+<p>Tree-ware automates many UI features and development tasks with a custom UI framework and wrappers around regular UI
+components.</p>
+<p>Users only need to specify which node in the model tree a UI component corresponds to and the tree-ware UI framework
+will automate the following:</p>
+<ol>
+<li>Getting data from the backend and displaying it in the UI</li>
+<li>Tracking changes</li>
+<li>Allowing users to review changes</li>
+<li>Validating user input</li>
+<li>Tracking errors</li>
+<li>Allowing users to review errors</li>
+<li>Sending changes to the backend</li>
+<li>Displaying backend validation errors down to the component level</li>
+<li>Controlling Access</li>
+<li>Defining access control</li>
+<li>Displaying the UI as a dialog or as a wizard</li>
+<li>Updating the UI whenever the data changes on the backend</li>
+</ol>
+<h1 id="tree-ware-api">Tree-Ware API</h1>
+<p>A quick high-level recap of the tree-ware API: the tree-ware API allows clients to get or set any number of nodes in the
+model tree. To get model data, you build a get-request model tree that specifies the nodes to be returned in the
+get-response model tree. To set model data, you build a set-request model tree that specifies the nodes and values to be
+set.</p>
+<p>Note that a node in the model tree can be identified by a path, and when you combine a collection of such paths, you end
+up with a model tree.</p>
+<h1 id="ui-path-bindings">UI Path Bindings</h1>
+<p>When you create a tree-ware UI component, you can specify a model node path that is "bound" to that component. This path
+is used by the tree-ware UI framework to fetch data for that UI component, to set data entered by the user in that UI
+component, and other automated functionality.</p>
+<h1 id="component-lifecycle">Component Lifecycle</h1>
+<p>When a page or a dialog is displayed for the first time, the UI framework walks through the component hierarchy, gathers
+their model node paths, and builds a single get-request from those model node paths. The framework issues this single
+get-request to get all the data needed by the page or dialog. Once the response arrives, the framework breaks down the
+response model tree into individual node paths and distributes them to the components that the paths are bound to.</p>
+<p>When the user clicks the save or apply button, the framework does the same thing. It gathers model node paths and values
+from components with changes, and builds a single set-request from those model node paths and values. The framework
+issues this single set-request. If there is an error response, the framework breaks down the error model tree into
+individual node paths and distributes them to the components that the paths are bound to. The components then display
+those errors.</p>
+<h1 id="change-tracking">Change Tracking</h1>
+<p>Each tree-ware component keeps track of whether the user has changed its value or not by maintaining the original value
+as well as the new value. The component displays a change indicator if it has changes. The change status is propagated
+to parent components so that they can indicate that they have changes in them. For example, a tab can indicate it has
+changes in it even if it is not the active tab. This helps users easily navigate to components that have changes in
+them.</p>
+<p>The framework also provides buttons to navigate to the next/previous change if users want to review changes before they
+save/apply them.</p>
+<p>Change tracking also helps the framework determine which model nodes have changed and therefore construct a set-request
+with just the changed nodes.</p>
+<h1 id="error-tracking">Error Tracking</h1>
+<p>Error tracking is similar to change tracking: components keep track of errors. The component displays error messages if
+it has errors. The error status is propagated to parent components so that they can indicate that they have errors in
+them. For example, a tab can indicate it has errors in it even if it is not the active tab. This helps users easily
+navigate to components that have errors.</p>
+<p>The framework also provides buttons to navigate to the next/previous error to help quickly find errors in a large UI.</p>
+<p>There are 2 sources of errors for components:</p>
+<ol>
+<li>Frontend validation errors: the framework uses constraints defined in the meta-model for the model node path bound to
+   a component to automatically validate user input in that component. This way, user errors are caught sooner by the
+   frontend rather than later by the backend.</li>
+<li>Backend validation errors: these errors occur when the backend validates a set-request. The validation errors are
+   returned as a model tree in the set-response. As described earlier, these errors are automatically propagated to the
+   corresponding components by the framework.</li>
+</ol>
+<p>API errors like inability to reach the backend are displayed by the framework at the top of the page or dialog since
+such errors are not specific to a particular component.</p>
+<h1 id="access-control">Access Control</h1>
+<p>The framework automatically fetches RBAC definitions using the tree-ware API. Note that the RBAC definition is the same
+shape as the model tree. The framework matches the RBAC definitions to components based on their path bindings. Based on
+the matching, the framework hides (no access), disables (read-only access), or enables (read-write access) components.</p>
+<h1 id="access-control-definition">Access Control Definition</h1>
+<p>In this mode, every component will show controls for the user to specify whether the role being defined will have
+read-only or read-write access to that component. This mode can show an existing role definition, allow it to be edited,
+and allow it to be saved. The UI framework will take care of getting and setting the role definition via the tree-ware
+API.</p>
+<p>This mode improves the UX for role definition. Users do not have to deal with permission names and wonder if they
+enabled/disabled the right permission. They don't have to wonder if they correctly disabled access to a portion of the
+UI. Instead, they get to see the role in the context of the UI.</p>
+<p>This raises the question: what if the UI does not use the entire model tree. How does the user permit/deny access to the
+parts of the model tree not used by the UI? The UI framework has sufficient information to determine which parts of the
+model tree are not used by the UI. So it can show a separate UI for specifying access to those nodes of the model tree.
+It can also show this separate UI for the entire model tree for those users who only use the API and not the UI.</p>
+<p>This is a roadmap feature. The detailed design will be documented
+after <a href="https://github.com/tree-ware/tree-ware-kotlin-core/issues/57">RBAC</a> has been implemented in the tree-ware
+backend.</p>
+<h1 id="progressive-disclosure">Progressive Disclosure</h1>
+<p>All parts of the UI page or dialog definition need not be visible when first opened. Parts of the UI, like inactive tabs
+and child dialogs, can be defined but not visible until the user interacts with the UI to make them visible. Developers
+can specify if data should be pre-fetched for the invisible components. If data is to be pre-fetched, the framework uses
+the path bindings of invisible components to fetch data for those components as well.</p>
+<p>The framework is able to track changes and errors for invisible components as well. As a result, a single save/apply
+button on the main screen is sufficient; save/apply buttons are not necessary in each tab or in each child/grandchild
+dialog.</p>
+<h1 id="different-views">Different Views</h1>
+<p>The framework can render the UI as a dialog or as a wizard. Developers do not need to specify 2 separate definitions.
+The framework can render either from a single definition.</p>
+<p>This is a roadmap feature. The detailed design will be documented later.</p>
+<h1 id="subscribing-to-changes">Subscribing to Changes</h1>
+<p>Once tree-ware supports <a href="https://github.com/tree-ware/tree-ware-kotlin-core/issues/8">pub-sub</a>, the UI framework will
+use subscription-requests instead of get-requests to fetch data for the UI. This will automatically update the UI
+whenever the model changes in the backend.</p>
+<p>This also applies to the RBAC definitions. The framework will subscribe to the RBAC definitions for the logged-in user.
+If an admin changes the RBAC definitions in a different UI session, those changes will be received asynchronously by
+other UI sessions and the UI framework will automatically change access to components in those UI sessions.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Overview">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Overview
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../auto-generated-ui/" class="md-footer__link md-footer__link--next" aria-label="Next: Auto Generated UI">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Auto Generated UI
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.expand", "navigation.footer", "navigation.indexes", "navigation.path", "navigation.sections", "navigation.tracking", "search.highlight", "search.suggest", "toc.follow", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
